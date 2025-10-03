@@ -1,0 +1,35 @@
+# github.com/allan-simon/go-singleinstance v0.0.0-20210120080615-d0997106ab37
+## explicit; go 1.15
+github.com/allan-simon/go-singleinstance
+# github.com/dlasky/gotk3-layershell v0.0.0-20240515133811-5c5115f0d774
+## explicit; go 1.15
+github.com/dlasky/gotk3-layershell/layershell
+# github.com/gotk3/gotk3 v0.6.5-0.20240618185848-ff349ae13f56
+## explicit; go 1.14
+github.com/gotk3/gotk3/cairo
+github.com/gotk3/gotk3/gdk
+github.com/gotk3/gotk3/glib
+github.com/gotk3/gotk3/gtk
+github.com/gotk3/gotk3/internal/callback
+github.com/gotk3/gotk3/internal/closure
+github.com/gotk3/gotk3/internal/slab
+github.com/gotk3/gotk3/pango
+# github.com/joshuarubin/go-sway v1.2.0
+## explicit; go 1.12
+github.com/joshuarubin/go-sway
+# github.com/joshuarubin/lifecycle v1.1.4
+## explicit; go 1.18
+github.com/joshuarubin/lifecycle
+# github.com/sirupsen/logrus v1.9.3
+## explicit; go 1.13
+github.com/sirupsen/logrus
+# go.uber.org/multierr v1.11.0
+## explicit; go 1.19
+go.uber.org/multierr
+# golang.org/x/sync v0.10.0
+## explicit; go 1.18
+golang.org/x/sync/errgroup
+# golang.org/x/sys v0.29.0
+## explicit; go 1.18
+golang.org/x/sys/unix
+golang.org/x/sys/windows
